@@ -4,7 +4,7 @@ Excerpt: The ED has warned Myntra of a penalty of up to $535 Mn over alleged for
 
 Description:
 
-**India warns Myntra and Tiger Global of penalties of up to $535 Mn in a foreign investment probe**
+**India warns Myntra of a penalty of up to $535 Mn, and Tiger Global of fines, in a foreign investment probe**
 The Enforcement Directorate alleges that between 2010 and 2015 Myntra sold its wholesale stock to a "dummy company" with $1,000 in share capital, run by its staff, to get around the ban on foreign-funded firms selling directly to consumers. The penalty can go up to three times the $178 Mn involved, against Myntra's annual revenue of about $565 Mn. Early investors Tiger Global and Accel are accused of investing without due diligence, and 30.4 Mn Myntra shares issued to them are named as liable for confiscation.
 *Source: Reuters, ET Retail*
 
